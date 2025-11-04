@@ -1,4 +1,4 @@
-**DEFINIÇÃO DE OBJETIVOS**
+**PROJETO - LABORATÓRIO DE BANCO DE DADOS**
 
 Este trabalho tem como principal finalidade contribuir para a **melhoria da comunicação** e da **Administração interna** de uma Organização Não Governamental (ONG), por meio do **uso estratégico da tecnologia**.
 
